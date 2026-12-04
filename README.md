@@ -40,14 +40,14 @@ An interactive tool to **see animated inferences** and explore the **inner worki
 ### 🎨 Latest Images Drawn by users of the Visualizer
 
 <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
-  <img src="https://www.008032025.xyz/api/random_image?t=1796262615" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796256921" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796259944" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796261183" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796271512" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796246892" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796253135" alt="Random Image" width="200"/>
-  <img src="https://www.008032025.xyz/api/random_image?t=1796277322" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796413042" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796403517" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796412017" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796392158" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796401795" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796411050" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796407473" alt="Random Image" width="200"/>
+  <img src="https://www.008032025.xyz/api/random_image?t=1796399946" alt="Random Image" width="200"/>
 </div>
 
 
